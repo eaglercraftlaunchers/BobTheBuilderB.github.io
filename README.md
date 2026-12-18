@@ -15,7 +15,9 @@
       
       Github Website - https://bobthebuilder.github.io/eaglercraftcentral/
         
-      Vercel Website - https://eaglercraftcentral.vercel.app/
+      Cloudflare Website - https://eaglercraftcentral.chaitya-maddukuri.workers.dev/
+
+      Vercel Website - https://eaglercraftcentral.vercel.app/ (paused until Jan 17 2027)
 
  
   Eaglerserver-List:
